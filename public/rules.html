@@ -4,24 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="查看 BoardingPassMuseum 登机牌、火车票与特殊行李标记投稿要求、隐私保护规范和审核流程。"><link rel="canonical" href="https://bpmuseum.org.cn/rules.html"><meta name="robots" content="index,follow"><title>投稿及审核条例 · BoardingPassMuseum</title>
-  <script src="security.js?v=20261024-error-feedback"></script>
+  <script src="security.js?v=20261024-feedback-abort-guard"></script>
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css?v=20261024-focus-animation">
   <link rel="stylesheet" href="features.css?v=20261024-focus-picker">
-  <script src="theme.js?v=20261024-share-default"></script>
-  <script src="rules-i18n.js?v=20261011-metro-ticket" defer></script>
-  <link rel="stylesheet" href="site-polish.css?v=20261011-light-contrast-metro">
+  <script src="theme.js?v=20261127-policy-layout"></script>
+  <script src="rules-i18n.js?v=20261127-policy-layout" defer></script>
+  <link rel="stylesheet" href="site-polish.css?v=20261127-policy-layout">
+  <link rel="stylesheet" href="policy-layout.css?v=20261127-policy-layout">
 </head>
 <body>
   <header class="menubar"><div class="brand"><span data-bpm-icon="plane"></span> BoardingPassMuseum</div><nav><a href="index.html">展厅</a><a href="login.html">登录</a></nav></header>
-  <main class="bpm-form-page">
-    <a href="index.html">← 返回展厅</a>
-    <h1>投稿及审核条例</h1>
-    <div class="bpm-rule-text">
+  <main class="bpm-form-page bpm-info-page bpm-policy-page">
+    <a class="bpm-back-link" href="index.html">← 返回展厅</a>
+    <section class="bpm-page-hero"><span>BoardingPassMuseum</span><h1 data-i18n="rules.title">投稿及审核条例</h1><p data-i18n="rules.intro">关于投稿类别、票据隐私保护、审核、申诉和内容权利的说明。</p></section>
+    <nav class="bpm-policy-toc" aria-label="投稿及审核条例目录">
+      <strong data-i18n="policy.contents">本页目录</strong>
+      <a href="#posting" data-i18n="policy.submission">投稿基本要求</a>
+      <a href="#privacy" data-i18n="policy.privacy">隐私与图片处理</a>
+      <a href="#review" data-i18n="policy.review">审核与申诉</a>
+      <a href="#rights" data-i18n="policy.rights">权利与责任</a>
+    </nav>
+    <article class="bpm-panel bpm-rule-text bpm-policy-content">
       <p><strong>规则版本：2026.10.11</strong> · 生效日期：2026-10-11</p>
       <p>本条例适用于 BoardingPassMuseum 的全部投稿和审核工作。本站以内容真实、合法合规、尊重版权和保护隐私为原则。规则更新会在网站公告中保留历史版本。</p>
 
-      <h2>【投稿基本要求】允许投稿的类别</h2>
+      <h2 id="posting">投稿基本要求｜允许投稿的类别</h2>
       <ul>
         <li><strong>登机牌：</strong>接受民航纸质登机牌和电子登机牌，支持全球航线。投稿时请选择实际形式及国内、国际或地区航线，并填写航司、航班、出发机场和日期；无需填写到达机场。国内航线不显示到达国家 / 地区字段。</li>
         <li><strong>火车票：</strong>接受真实铁路客票。请填写运营公司、车次、出发站、到达站、出发国家和到达国家；跨国行程请分别选择两端国家。</li>
@@ -31,7 +39,7 @@
       <p>请勿重复投稿同一张票据、伪造票据、提交无权公开的他人票据，或上传与所选类别不符的图片。运营公司、航班或车次、地点、日期等信息应与票面相符。</p>
       <p>禁止提交违法或涉密内容、违背公序良俗的内容，以及未经授权的他人票据。投稿只面向已注册账户的用户。</p>
 
-      <h2>【隐私守护规范】票据质量与隐私</h2>
+      <h2 id="privacy">隐私守护规范｜票据质量与隐私</h2>
       <ul>
         <li>所有投稿图片仅接受 JPEG/JPG/PNG 原图。上传前会统一转为 WebP，最长边限制为 1280px，最终文件不得超过 1 MB；请使用图片编辑器预览压缩结果。</li>
         <li>图片应清楚、完整，足以辨认票据类别及相关航空公司或铁路运营公司。热敏纸信息大面积褪色、关键内容模糊或票据主体被裁掉的稿件可能无法通过审核。</li>
@@ -43,18 +51,18 @@
         <li>AI 图片识别为可选功能。只有在你先处理、遮挡隐私并主动勾选同意后，当前编辑画布才会发送给 Cloudflare Workers AI 识别。本站不保存识别图片。AI 结果可能有误，请按票面逐项核对。</li>
       </ul>
 
-      <h2>【审核流程】审核、申诉与状态通知</h2>
+      <h2 id="review">审核流程｜审核、申诉与状态通知</h2>
       <p>投稿提交后进入审核队列，由超级管理员设置的排班审核人员处理；排班可以包含普通管理员和超级管理员。审核通过后，展品公开展示。管理员应依据本条例审核，公私分明，不得以权谋私。</p>
       <p>拒绝投稿时，审核人员必须引用本条例中的条款并说明具体问题。用户可以在“我的投稿”中对被拒稿件提交一次申诉，由超级管理员复核；申诉通过后稿件会重新进入审核队列。</p>
       <p>投稿提交、恢复、下架、审核结论和申诉处理等状态更新会发送至账户邮箱。请检查账户邮箱地址及垃圾邮件文件夹；邮件通知不改变站内的最终状态。</p>
       <p>用户可在“我的投稿”中下架自己的展品；公开展品也可向站方提出纠错。超级管理员可处理纠错并作最终管理决定。</p>
 
-      <h2>四、权利与责任</h2>
+      <h2 id="rights">权利与责任</h2>
       <p>投稿者须确保内容合法、真实并有权提交。投稿即表示允许 BoardingPassMuseum 以非商业方式在站内展示该内容；如需下架，可通过站内功能或联系技术支持邮箱申请。</p>
       <p>本网站免费提供服务。任何管理员不得向用户索要钱财；遇到此类情况，请保留证据并联系技术支持邮箱。用户应自行确认公开图片不会泄露本人或他人的隐私。</p>
       <p>本站可拒绝不符合条例的稿件，并按站内规则处理违法、侵权、涉密或恶意内容。本条例更新会通过网站公告发布。</p>
-    </div>
+    </article>
   </main>
-  <script src="auth.js?v=20261017-recruitment-eligibility"></script>
+  <script src="auth.js?v=20261024-hidden-admin-application"></script>
 </body>
 </html>

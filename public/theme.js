@@ -105,6 +105,9 @@
         "submit.tag.business":"商務艙","submit.tag.premiumEconomy":"超級經濟艙","submit.tag.first":"頭等艙","submit.tag.silver":"銀卡","submit.tag.gold":"金卡","submit.tag.platinum":"白金卡","submit.tag.assistance":"特殊保障","submit.tag.transfer":"轉機","submit.tag.other":"其他"
     });
     Object.assign(translations.en,{
+        "policy.contents":"On this page","policy.submission":"Submission requirements","policy.privacy":"Privacy and image handling","policy.review":"Review and appeals","policy.rights":"Rights and responsibilities","policy.general":"Overview","policy.levels":"Levels","policy.achievements":"Achievements","policy.community":"Community","policy.additional":"Additional terms",
+        "rules.title":"Submission and review rules","rules.intro":"Requirements for exhibit categories, image privacy, review, appeals, and content rights.","communityRules.eyebrow":"Community and collecting","communityRules.title":"Levels, achievements, and community rules","communityRules.intro":"How levels are calculated, how achievements are earned, and what standards apply to the community.",
+        "about.registeredUsers":"Registered users","about.retainedSubmissions":"Exhibits in the gallery","about.reviewQueue":"Awaiting review","about.reviewQueueHint":"This shows only the number of submissions currently awaiting review; submission details are not public. The count may be delayed by up to about five minutes.",
         "privacy.back":"Back to gallery","privacy.eyebrow":"Accounts and data","privacy.title":"Privacy notice","privacy.effective":"Effective: October 24, 2026",
         "privacy.collect.heading":"Information we handle","privacy.collect.body":"We handle your username, email, password verification data, profile, and the ticket images, stories, community content, and reports you choose to submit. Session and security data keep you signed in and protect your account.",
         "privacy.use.heading":"How we use it","privacy.use.body":"This information supports accounts, exhibit review, favorites, community features, security, appeals, and replies to your feedback. Submission, withdrawal, review, and appeal updates are emailed to your account. We do not sell personal information or show passwords or verification codes to other users.",
@@ -118,6 +121,9 @@
         "privacy.changes.heading":"Changes to this notice","privacy.changes.body":"We will update this page when our data practices materially change and, when appropriate, explain the change in a site announcement."
     });
     Object.assign(translations["zh-TW"],{
+        "policy.contents":"本頁目錄","policy.submission":"投稿基本要求","policy.privacy":"隱私與圖片處理","policy.review":"審核與申訴","policy.rights":"權利與責任","policy.general":"總則","policy.levels":"等級","policy.achievements":"成就","policy.community":"社群規範","policy.additional":"附則",
+        "rules.title":"投稿與審核規則","rules.intro":"關於投稿類別、票據隱私保護、審核、申訴及內容權利的說明。","communityRules.eyebrow":"社群與收藏規範","communityRules.title":"等級、成就與社群規則","communityRules.intro":"了解等級計算方式、成就條件與社群交流規範。",
+        "about.registeredUsers":"註冊使用者","about.retainedSubmissions":"展廳留存投稿","about.reviewQueue":"等待審核","about.reviewQueueHint":"此處只顯示目前等待審核的投稿總數，不公開稿件內容；統計結果可能有約 5 分鐘的延遲。",
         "privacy.back":"返回展廳","privacy.eyebrow":"帳戶與資料","privacy.title":"隱私說明","privacy.effective":"生效日期：2026 年 10 月 24 日",
         "privacy.collect.heading":"我們處理哪些資料","privacy.collect.body":"使用服務時，我們會處理你提供的使用者名稱、電子郵件、密碼驗證資料、個人資料，以及你主動提交的票券圖片、故事、社群內容與檢舉。登入工作階段與安全驗證資料用於維持登入狀態及保護帳戶。",
         "privacy.use.heading":"資料用途","privacy.use.body":"資料用於提供帳戶、展品審核、收藏、社群互動、安全防護、申訴處理及回覆意見。投稿、下架、審核與申訴狀態會寄送至帳戶電子郵件。我們不會出售個人資料，也不會向其他使用者展示密碼或驗證碼。",

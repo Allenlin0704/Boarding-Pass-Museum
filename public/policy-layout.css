@@ -1,0 +1,36 @@
+/* Site-wide visual language: quiet surfaces, useful contrast, BoardingPassMuseum blue. */
+.bpm-public-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 8px}
+.bpm-public-stats article{display:grid;gap:4px;padding:18px 20px;border:1px solid var(--bpm-border);border-radius:16px;background:var(--bpm-card)}
+.bpm-public-stats strong{font-size:clamp(1.65rem,5vw,2.5rem);line-height:1.1;color:var(--bpm-text);font-variant-numeric:tabular-nums}
+.bpm-public-stats span,.bpm-info-page #publicStatsUpdated{color:var(--bpm-muted)}
+@media(max-width:520px){.bpm-public-stats{grid-template-columns:1fr;gap:8px}.bpm-public-stats article{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px}.bpm-public-stats strong{font-size:clamp(1.4rem,6vw,1.9rem)}.bpm-public-stats span{font-size:.95rem}.bpm-stat-note{font-size:.9rem}}
+.bpm-about-page{max-width:1040px}
+.bpm-stat-note{margin:10px 0 0;color:var(--bpm-muted);line-height:1.6}
+.bpm-policy-page{max-width:1040px}
+.bpm-policy-toc{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 22px;padding:14px 16px;border:1px solid var(--bpm-border);border-radius:14px;background:var(--bpm-card);color:var(--bpm-text)}
+.bpm-policy-toc strong{margin-right:4px;color:var(--bpm-muted);font-size:.9rem}
+.bpm-policy-toc a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border:1px solid var(--bpm-border);border-radius:999px;background:var(--bpm-input);color:var(--bpm-text)!important;text-decoration:none;font-size:.94rem}
+.bpm-policy-toc a:hover{border-color:var(--bpm-accent);color:var(--bpm-accent-strong)!important}
+.bpm-policy-content{white-space:normal!important;line-height:1.8}
+.bpm-policy-content h2{margin:30px 0 12px;padding-top:18px;border-top:1px solid var(--bpm-border);color:var(--bpm-text);font-size:clamp(1.25rem,2.5vw,1.55rem);scroll-margin-top:82px}
+.bpm-policy-content h2:first-child{margin-top:12px;padding-top:0;border-top:0}
+.bpm-policy-content>section:first-child h2{margin-top:12px;padding-top:0;border-top:0}
+.bpm-policy-content h3{margin:22px 0 8px;color:var(--bpm-text);font-size:1.08rem;scroll-margin-top:82px}
+.bpm-policy-content p,.bpm-policy-content li{color:var(--bpm-text);line-height:1.8}
+.bpm-policy-content ul,.bpm-policy-content ol{padding-left:1.45rem}
+.bpm-policy-content li+li{margin-top:7px}
+.bpm-achievement-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px!important;padding:0!important;list-style:none}
+.bpm-achievement-list li{display:grid;gap:3px;margin:0!important;padding:12px 14px;border:1px solid var(--bpm-border);border-radius:10px;background:var(--bpm-input)}
+.bpm-achievement-list strong{color:var(--bpm-text)}
+.bpm-achievement-list span{color:var(--bpm-muted);font-size:.95rem;line-height:1.55}
+.bpm-policy-section{scroll-margin-top:82px}
+.bpm-policy-content details{margin:18px 0;padding:14px 16px;border:1px solid var(--bpm-border);border-radius:12px;background:var(--bpm-card)}
+.bpm-policy-content summary{cursor:pointer;color:var(--bpm-text);font-weight:650}
+.bpm-level-table{width:100%;border-collapse:collapse;margin:14px 0 24px;color:var(--bpm-text)}
+.bpm-level-table th,.bpm-level-table td{padding:11px 13px;border:1px solid var(--bpm-border);text-align:left;vertical-align:top}
+.bpm-level-table th{background:var(--bpm-input);font-weight:650}
+.bpm-policy-links-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.bpm-policy-links-grid a{display:grid;gap:6px;padding:15px;border:1px solid var(--bpm-border);border-radius:12px;background:var(--bpm-input);color:var(--bpm-text)!important;text-decoration:none}
+.bpm-policy-links-grid a:hover{border-color:var(--bpm-accent)}
+.bpm-policy-links-grid a span{color:var(--bpm-muted);font-size:.94rem;line-height:1.55}
+@media(max-width:700px){.bpm-policy-toc{gap:6px;padding:12px}.bpm-policy-toc a{min-height:42px;padding:0 10px;font-size:.9rem}.bpm-policy-links-grid{grid-template-columns:1fr}.bpm-level-table{font-size:.95rem}.bpm-level-table th,.bpm-level-table td{padding:9px 8px}.bpm-achievement-list{grid-template-columns:1fr}}

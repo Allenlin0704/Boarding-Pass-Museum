@@ -12,11 +12,12 @@ const checkTicketImage=async(env,image)=>{
 export async function reviewRoute(request,env,url,user) {
   const path=url.pathname;
   if(request.method==='GET'&&path==='/api/public/stats') {
-    const [users,exhibits]=await Promise.all([
+    const [users,exhibits,reviewQueue]=await Promise.all([
       env.DB.prepare('SELECT COUNT(*) AS total FROM users WHERE deleted_at IS NULL').first(),
-      env.DB.prepare('SELECT COUNT(*) AS total FROM flights').first()
+      env.DB.prepare('SELECT COUNT(*) AS total FROM flights').first(),
+      env.DB.prepare("SELECT COUNT(*) AS total FROM flights WHERE status='screening'").first()
     ]);
-    return new Response(JSON.stringify({registered_users:Number(users?.total||0),retained_submissions:Number(exhibits?.total||0),updated_at:new Date().toISOString()}),{headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'public, max-age=300'}});
+    return new Response(JSON.stringify({registered_users:Number(users?.total||0),retained_submissions:Number(exhibits?.total||0),review_queue_submissions:Number(reviewQueue?.total||0),updated_at:new Date().toISOString()}),{headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'public, max-age=300'}});
   }
   if(request.method==='GET'&&path==='/api/my/annual-report') {
     if(!user)return reply({error:'请先登录'},401);
