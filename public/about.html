@@ -13,6 +13,8 @@
   <link rel="stylesheet" href="features.css?v=20261024-focus-picker">
   <link rel="stylesheet" href="site-polish.css?v=20261127-policy-layout">
   <link rel="stylesheet" href="policy-layout.css?v=20261127-policy-layout">
+  <link rel="stylesheet" href="brand/tokens.css?v=1">
+  <link rel="stylesheet" href="visual-identity.css?v=1">
   <script src="theme.js?v=20261127-policy-layout"></script>
 </head>
 <body>
@@ -26,6 +28,22 @@
       <span>BoardingPassMuseum</span>
       <h1>关于我们</h1>
       <p>一个由航空爱好者维护的登机牌数字收藏馆。</p>
+    </section>
+    <section class="bpm-panel identity" aria-labelledby="identity-title">
+      <div class="identity-intro"><span class="identity-kicker">BOARDINGPASSMUSEUM / VISUAL IDENTITY</span><h2 id="identity-title" data-vis="title">我们的视觉识别</h2><p data-vis="intro">从登机牌、航线与天空出发，为每一段旅程留下清晰而安静的印记。</p></div>
+      <div class="identity-hero"><img src="favicon.png" alt="BoardingPassMuseum 标志"><div><span data-vis="logoLabel">品牌标志</span><strong>BoardingPassMuseum</strong><p data-vis="logoText">飞机与航迹连接起 BPM，代表收藏与旅程。</p></div></div>
+      <div class="identity-grid">
+        <div><h3 data-vis="colors">品牌色彩</h3><p data-vis="colorsText">深蓝承载档案的沉稳，天空蓝记录飞行的方向。</p><div class="identity-swatches"><div><i style="--swatch:#062451"></i><strong data-vis="navy">航迹深蓝</strong><small>#062451</small></div><div><i style="--swatch:#58A5EE"></i><strong data-vis="sky">天空蓝</strong><small>#58A5EE</small></div><div><i style="--swatch:#FFFFFF"></i><strong data-vis="white">云白</strong><small>#FFFFFF</small></div></div></div>
+        <div><h3 data-vis="type">文字与语言</h3><p data-vis="typeText">英文名称保持完整书写；中文名称随语言使用简体或繁体，版面优先保证阅读清晰。</p><div class="identity-type"><span>BoardingPassMuseum</span><span>登机牌博物馆</span><span>登機牌博物館</span></div></div>
+      </div>
+      <div class="identity-ticket"><div><small data-vis="principle">视觉原则</small><strong data-vis="principleText">留白 · 清晰 · 真实</strong></div><p data-vis="principleDetail">参考票据的信息层级，以克制的线条和充足留白，让展品与故事成为主角。</p></div>
+      <div class="identity-manual">
+        <section><span class="identity-index">01 / MARK</span><h3 data-vis="markTitle">标志使用</h3><p data-vis="markRules">优先使用完整标志，保持原有比例；四周保留足够空白，避免拉伸、重新上色或放在杂乱背景上。小尺寸下应检查文字是否清晰。</p><div class="identity-mark-demo"><div><img src="favicon.png" alt=""><span data-vis="clearSpace">保留空间</span></div><p data-vis="markCaption">标志置于干净、对比充足的背景上。</p></div></section>
+        <section><span class="identity-index">02 / SYSTEM</span><h3 data-vis="systemTitle">版式与图形语言</h3><p data-vis="systemText">以登机牌的分区、细线和对齐为基础，使用航迹弧线连接内容。标题、正文、编号依次递减，航线代码与日期采用清晰的数字字形。</p><div class="identity-line-demo"><span>BOARDINGPASSMUSEUM</span><div>CAN <b>—</b> LHR</div><small>FLIGHT / DATE / COLLECTION</small></div></section>
+        <section><span class="identity-index">03 / IMAGERY</span><h3 data-vis="photoTitle">摄影与影像</h3><p data-vis="photoText">优先使用真实、经授权的航空与票据照片；保留自然光线和必要的署名。文字叠加在照片上时，应使用有足够对比的遮罩或独立底色。</p></section>
+        <section><span class="identity-index">04 / MOTION</span><h3 data-vis="motionTitle">动态与数字体验</h3><p data-vis="motionText">航迹可缓慢延展，内容以短促、平稳的位移进入；动效应服务阅读，支持减少动态效果的系统设置。</p></section>
+      </div>
+      <section class="identity-applications"><span class="identity-index">05 / APPLICATIONS</span><h3 data-vis="applicationTitle">应用示例</h3><p data-vis="applicationText">同一套标志、颜色与信息层级，可用于展品分享、网站公告和社交媒体。</p><div class="identity-examples"><div class="identity-example identity-example-dark bpm-brand-panel"><small class="bpm-brand-eyebrow">BOARDINGPASSMUSEUM</small><strong data-vis="exampleTitle">每一张票，都是一段旅程。</strong><span data-vis="exampleLabel">展品分享 / 示例</span></div><div class="identity-example identity-example-light"><small>BOARDINGPASSMUSEUM</small><strong data-vis="noticeTitle">博物馆公告</strong><span data-vis="noticeText">清晰传递每一次更新。</span></div></div></section>
     </section>
     <section class="bpm-panel" aria-labelledby="museumStatsHeading">
       <h2 id="museumStatsHeading">社区收藏概览</h2>
@@ -79,5 +97,6 @@
     </section>
   </main>
   <script src="about.js?v=20261127-review-queue"></script>
+  <script src="visual-identity.js?v=1"></script>
 </body>
 </html>

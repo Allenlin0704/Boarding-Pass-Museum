@@ -1,5 +1,14 @@
 (function () {
 
+    const brandStyles = document.createElement('link');
+    brandStyles.rel = 'stylesheet';
+    brandStyles.href = '/brand/site.css?v=20261128';
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => document.head.appendChild(brandStyles), {once:true});
+    } else {
+        document.head.appendChild(brandStyles);
+    }
+
     // Keep management pages on their dedicated host. The API separately binds
     // staff sessions to that host, so this navigation guard is not the security boundary.
     const adminHost = "admin.bpmuseum.org.cn";

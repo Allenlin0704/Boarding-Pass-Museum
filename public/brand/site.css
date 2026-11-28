@@ -1,0 +1,12 @@
+@import url('/brand/tokens.css?v=1');
+/* Shared identity across the gallery, account and management pages. */
+:root{--bpm-brand-surface:#121c28;--bpm-brand-surface-raised:#1b2938;--bpm-brand-foreground:#f4f8fc;--bpm-brand-secondary:#bbcbd9;--bpm-brand-outline:#405668;--bpm-brand-action:#8fc9ff}
+html.light-theme{--bpm-brand-surface:#f3f7fb;--bpm-brand-surface-raised:#fff;--bpm-brand-foreground:#10283d;--bpm-brand-secondary:#465d70;--bpm-brand-outline:#c5d4e0;--bpm-brand-action:#174b76}
+body{font-family:var(--bpm-brand-font)}
+.menubar .brand{font-family:var(--bpm-brand-font);font-weight:700;letter-spacing:-.02em}
+.menubar{border-bottom:1px solid var(--bpm-brand-outline)}
+.menubar a:focus-visible,.menubar button:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--bpm-brand-action);outline-offset:3px}
+.bpm-page-hero h1,.bpm-panel h2,.sa-panel h2{letter-spacing:-.025em}
+.bpm-panel,.sa-panel,.bpm-policy-toc{border-color:var(--bpm-brand-outline)}
+.bpm-back-link,.bpm-info-page .bpm-panel a{color:var(--bpm-brand-action)}
+@media(max-width:600px){.menubar .brand{letter-spacing:-.03em}.bpm-page-hero h1{overflow-wrap:anywhere}}

@@ -1,0 +1,6 @@
+/* BoardingPassMuseum visual identity: shared brand primitives. */
+:root{--bpm-brand-navy:#062451;--bpm-brand-sky:#58a5ee;--bpm-brand-white:#fff;--bpm-brand-ink:#152432;--bpm-brand-mist:#eaf3fa;--bpm-brand-font:system-ui,-apple-system,"Noto Sans SC","Microsoft YaHei",sans-serif;--bpm-brand-space:8px;--bpm-brand-radius:8px;--bpm-brand-rule:1px solid currentColor}
+.bpm-brand-wordmark{font-family:var(--bpm-brand-font);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere}
+.bpm-brand-eyebrow{font:700 .75rem/1.4 var(--bpm-brand-font);letter-spacing:.1em;text-transform:uppercase}
+.bpm-brand-panel{padding:calc(var(--bpm-brand-space)*3);background:var(--bpm-brand-navy);color:var(--bpm-brand-white)}
+.bpm-brand-rule{border:0;border-top:var(--bpm-brand-rule);opacity:.35}
