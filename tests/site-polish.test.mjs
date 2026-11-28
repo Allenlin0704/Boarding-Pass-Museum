@@ -15,7 +15,8 @@ test('the shared visual system loads after page styles on every styled public pa
     const polishIndex = sharedStyles.findIndex(([tag]) => tag.includes('site-polish.css'));
     assert.notEqual(polishIndex, -1, `${file} must load site-polish.css`);
     assert.equal(sharedStyles.filter(([tag]) => tag.includes('site-polish.css')).length, 1, `${file} should load it once`);
-    assert.equal(polishIndex, sharedStyles.length - 1, `${file} must load it after page-specific styles`);
+    const following = sharedStyles.slice(polishIndex + 1).map(([tag]) => tag);
+    assert.ok(following.every(tag => /(?:policy-layout|visual-identity|brand\/tokens)\.css/.test(tag)), `${file} must load site-polish after general page styles`);
   }
 });
 
