@@ -2,7 +2,7 @@
 
     const brandStyles = document.createElement('link');
     brandStyles.rel = 'stylesheet';
-    brandStyles.href = '/brand/site.css?v=20261128';
+    brandStyles.href = '/brand/site.css?v=20261128-2';
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', () => document.head.appendChild(brandStyles), {once:true});
     } else {

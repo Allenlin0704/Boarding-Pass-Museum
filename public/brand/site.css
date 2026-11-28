@@ -2,6 +2,8 @@
 /* Shared identity across the gallery, account and management pages. */
 :root{--bpm-brand-surface:#121c28;--bpm-brand-surface-raised:#1b2938;--bpm-brand-foreground:#f4f8fc;--bpm-brand-secondary:#bbcbd9;--bpm-brand-outline:#405668;--bpm-brand-action:#8fc9ff}
 html.light-theme{--bpm-brand-surface:#f3f7fb;--bpm-brand-surface-raised:#fff;--bpm-brand-foreground:#10283d;--bpm-brand-secondary:#465d70;--bpm-brand-outline:#c5d4e0;--bpm-brand-action:#174b76}
+.bpm-update-modal #closeBpmUpdate{background:#8fc9ff;color:#062451}
+html.light-theme .bpm-update-modal #closeBpmUpdate{background:#174b76;color:#fff}
 body{font-family:var(--bpm-brand-font)}
 .menubar .brand{font-family:var(--bpm-brand-font);font-weight:700;letter-spacing:-.02em}
 .menubar{border-bottom:1px solid var(--bpm-brand-outline)}
